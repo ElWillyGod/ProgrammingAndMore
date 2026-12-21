@@ -148,7 +148,7 @@
             }
           }
         ],
-        "currentTab": 9
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -309,8 +309,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9ec9db28d5c3b9ea",
+  "active": "0f69941631361c5f",
   "lastOpenFiles": [
+    "file:/home/wilson/Descargas/Passbolt en web-prod-ring1 acceso, arquitectura – Procedimiento de actualización.md",
     "EX200 RHCSA/EX200 RHCSA.md",
     "EX200 RHCSA/Tips and tricks.md",
     "EX280 OpenShift/EX280 OpenShift.md",
